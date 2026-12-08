@@ -3,6 +3,8 @@
 Mes solutions, en français, pour les défis du calendrier de l'Avent OSINT4FUN.
 Chaque jour a son dossier. Il contient le write-up (`.md`), l'image du défi et les captures d'écran de la résolution.
 
+> ℹ️ **À propos des write-ups :** je résous les défis moi-même et je prends mes notes pendant la résolution. Ensuite, une IA réécrit ces notes pour les rendre plus claires et plus faciles à lire. La démarche, les étapes et les réponses sont les miennes.
+
 > ⚠️ **Spoilers :** les réponses sont données dans chaque write-up. Si vous voulez chercher vous-même, ne lisez pas plus loin.
 
 ## Défis
