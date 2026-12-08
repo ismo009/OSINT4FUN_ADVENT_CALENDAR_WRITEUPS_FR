@@ -10,11 +10,20 @@ Chaque jour a son dossier. Il contient le write-up (`.md`), l'image du défi et 
 | Jour | Question | Techniques | Write-up |
 |---|---|---|---|
 | 1 | Quel est le numéro du vol que je vais prendre ? | Analyse visuelle, métadonnées EXIF (GPS), suivi de vols | [jour1/1.md](jour1/1.md) |
+| 2 | De combien était l'augmentation de salaire (brut) ? | Recherche d'image inversée, Street View, accords d'entreprise (Légifrance) | [jour2/2.md](jour2/2.md) |
+| 3 | Quelle est la phrase cachée sur le panneau du musée ? | Analyse visuelle, recherche d'image inversée, plan du musée, visite virtuelle 360° | [jour3/3.md](jour3/3.md) |
+| 4 | Quel est le nom de la mascotte peu connue de la garnison ? | Décodage Morse (audio), recherche historique (Verdun, fort de Vaux) | [jour4/4.md](jour4/4.md) |
+| 5 | Quel est le nom du navire secouru par un Breguet Atlantic ? | Recherche d'image inversée, archives de presse numérisées (Gallica, OCR) | [jour5/5.md](jour5/5.md) |
 
 ## Outils utilisés
 
 - **exiftool** / exif.tools : lire les métadonnées des images (GPS, date, appareil)
-- **Google Maps** : vérifier des coordonnées et des lieux
+- **Google Maps** / **Street View** : vérifier des coordonnées et des lieux, faire le tour des boutiques
+- **Google Lens** : recherche d'image inversée pour trouver un lieu
+- **Décodeur Morse audio** (International Morse Decoders) : transformer un fichier `.wav` en texte
+- **Légifrance** : textes officiels français, dont les accords d'entreprise
+- **Gallica** (BnF) : archives de presse numérisées, avec recherche plein texte (OCR) dans tous les numéros
+- **Visites virtuelles 360°** (Matterport) : se promener dans un lieu (ici un musée) et lire les panneaux comme sur place
 - **FlightAware** / **Flightradar24** : retrouver des vols et des lignes aériennes
 - **Recherche Google** : identifier des objets, des logos et des billets
 
