@@ -37,6 +37,8 @@ Chaque jour a son dossier. Il contient le write-up (`.md`), l'image du défi et 
 
 ```
 jourN/
-├── N.md        # write-up du jour
-└── *.png/jpg   # image du défi + captures
+├── N.md                     # write-up du jour
+├── 01-photo-challenge.png   # fichier du défi
+├── 02-….png, 03-….png …     # captures, dans l'ordre du write-up
+└── NN-validation.png        # réponse validée
 ```
