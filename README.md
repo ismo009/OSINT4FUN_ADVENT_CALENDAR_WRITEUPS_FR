@@ -14,6 +14,8 @@ Chaque jour a son dossier. Il contient le write-up (`.md`), l'image du défi et 
 | 3 | Quelle est la phrase cachée sur le panneau du musée ? | Analyse visuelle, recherche d'image inversée, plan du musée, visite virtuelle 360° | [jour3/3.md](jour3/3.md) |
 | 4 | Quel est le nom de la mascotte peu connue de la garnison ? | Décodage Morse (audio), recherche historique (Verdun, fort de Vaux) | [jour4/4.md](jour4/4.md) |
 | 5 | Quel est le nom du navire secouru par un Breguet Atlantic ? | Recherche d'image inversée, archives de presse numérisées (Gallica, OCR) | [jour5/5.md](jour5/5.md) |
+| 6 | Quel Pokémon, et qui a signé la carte, à quel événement ? | Numéro de certification PSA, recherche Google, code source d'une page (JSON Next.js) | [jour6/6.md](jour6/6.md) |
+| 7 | Quels jeux étaient 8e et 25e du Top 25 de Game Over! (1996) ? | Wayback Machine, deviner un nom de domaine (`.co.uk`) | [jour7/7.md](jour7/7.md) |
 
 ## Outils utilisés
 
@@ -23,6 +25,8 @@ Chaque jour a son dossier. Il contient le write-up (`.md`), l'image du défi et 
 - **Décodeur Morse audio** (International Morse Decoders) : transformer un fichier `.wav` en texte
 - **Légifrance** : textes officiels français, dont les accords d'entreprise
 - **Gallica** (BnF) : archives de presse numérisées, avec recherche plein texte (OCR) dans tous les numéros
+- **Wayback Machine** (Internet Archive) : voir un site disparu tel qu'il était à une date donnée, à partir de son adresse
+- **PSA Cert Verification** : retrouver la fiche d'une carte notée à partir du numéro sur son boîtier
 - **Visites virtuelles 360°** (Matterport) : se promener dans un lieu (ici un musée) et lire les panneaux comme sur place
 - **FlightAware** / **Flightradar24** : retrouver des vols et des lignes aériennes
 - **Recherche Google** : identifier des objets, des logos et des billets
