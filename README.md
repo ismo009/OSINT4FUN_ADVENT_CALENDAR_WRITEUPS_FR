@@ -19,11 +19,13 @@ Chaque jour a son dossier. Il contient le write-up (`.md`), l'image du défi et 
 | 6 | Quel Pokémon, et qui a signé la carte, à quel événement ? | Numéro de certification PSA, recherche Google, code source d'une page (JSON Next.js) | [jour6/6.md](jour6/6.md) |
 | 7 | Quels jeux étaient 8e et 25e du Top 25 de Game Over! (1996) ? | Wayback Machine, deviner un nom de domaine (`.co.uk`) | [jour7/7.md](jour7/7.md) |
 | 8 | Quel morceau passe sur la « Radio Plage » de l'hôtel, et quel est son numéro sur l'album ? | Recherche d'image inversée, Street View, site de l'hôtel, playlist Spotify | [jour8/8.md](jour8/8.md) |
+| 9 | Quel joueur porte une cravate noire et verte dans les miniatures d'une série UHC Minecraft de 2013 ? | Recherche Google, wiki de fans (Fandom), vidéos YouTube | [jour9/9.md](jour9/9.md) |
+| 10 | Quel conte, quel réalisateur, où sont les cibles de la boule de neige, et que dit le panneau près de la porte ? | Recherche Google, Wikipedia, extraction d'images d'une vidéo (yt-dlp, ffmpeg), lieux de tournage, monuments classés, Google Maps 3D, Street View | [jour10/10.md](jour10/10.md) |
 
 ## Outils utilisés
 
 - **exiftool** / exif.tools : lire les métadonnées des images (GPS, date, appareil)
-- **Google Maps** / **Street View** : vérifier des coordonnées et des lieux, faire le tour des boutiques
+- **Google Maps** / **Street View** : vérifier des coordonnées et des lieux, faire le tour des boutiques, retrouver un bâtiment en vue 3D et lire les panneaux sur sa façade
 - **Google Lens** : recherche d'image inversée pour trouver un lieu
 - **Décodeur Morse audio** (International Morse Decoders) : transformer un fichier `.wav` en texte
 - **Légifrance** : textes officiels français, dont les accords d'entreprise
@@ -33,6 +35,10 @@ Chaque jour a son dossier. Il contient le write-up (`.md`), l'image du défi et 
 - **PSA Cert Verification** : retrouver la fiche d'une carte notée à partir du numéro sur son boîtier
 - **Visites virtuelles 360°** (Matterport) : se promener dans un lieu (ici un musée) et lire les panneaux comme sur place
 - **FlightAware** / **Flightradar24** : retrouver des vols et des lignes aériennes
+- **yt-dlp** / **ffmpeg** : télécharger un passage d'une vidéo YouTube et le découper en images
+- **movie-locations.com** : retrouver les lieux de tournage d'un film, scène par scène
+- **Historic England** (British Listed Buildings) : fiche et coordonnées précises des monuments classés au Royaume-Uni
+- **Wikis de fans** (Fandom) : retrouver les participants et les dates d'une série YouTube
 - **Recherche Google** : identifier des objets, des logos et des billets
 
 ## Organisation
