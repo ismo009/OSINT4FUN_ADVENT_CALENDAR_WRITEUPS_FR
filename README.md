@@ -21,6 +21,8 @@ Chaque jour a son dossier. Il contient le write-up (`.md`), l'image du défi et 
 | 8 | Quel morceau passe sur la « Radio Plage » de l'hôtel, et quel est son numéro sur l'album ? | Recherche d'image inversée, Street View, site de l'hôtel, playlist Spotify | [jour8/8.md](jour8/8.md) |
 | 9 | Quel joueur porte une cravate noire et verte dans les miniatures d'une série UHC Minecraft de 2013 ? | Recherche Google, wiki de fans (Fandom), vidéos YouTube | [jour9/9.md](jour9/9.md) |
 | 10 | Quel conte, quel réalisateur, où sont les cibles de la boule de neige, et que dit le panneau près de la porte ? | Recherche Google, Wikipedia, extraction d'images d'une vidéo (yt-dlp, ffmpeg), lieux de tournage, monuments classés, Google Maps 3D, Street View | [jour10/10.md](jour10/10.md) |
+| 11 | Sur l'Instagram de l'hôtel, quel compte a publié une photo de la mascotte fin juillet 2026 ? | Recherche d'image inversée (Google Lens), suite du jour 1, Google Maps (vs OpenStreetMap), itinéraire, page de lieu Instagram | [jour11/11.md](jour11/11.md) |
+| 12 | Qui a imprimé le chromo Guérin-Boutron, qui est Tom Tit, quelle marque bordelaise, quel site, et qui l'a rachetée ? | Lecture d'une inscription, notices du Mucem, Wikipedia, revues de sociétés savantes (PDF), sites de passionnés, recoupement de sources | [jour12/12.md](jour12/12.md) |
 
 ## Outils utilisés
 
