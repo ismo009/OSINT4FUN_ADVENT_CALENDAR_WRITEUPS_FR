@@ -34,12 +34,14 @@ Chaque jour a son dossier. Il contient le write-up (`.md`), l'image du défi et 
 | 21 | Quelle phrase anglaise se cache derrière ce GIF de GTA San Andreas ? | Code source de la page, code de triche, Urban Dictionary, Quotes.net | [jour21/21.md](jour21/21.md) |
 | 22 | Dans quel sous-marin est cette affiche, quelle salle est en face, et que dit la plaque ? | Recherche web, Wikimedia Commons, visites filmées sur YouTube, planche d'images | [jour22/22.md](jour22/22.md) |
 | 23 | Que dit le texte en anglais sur le panneau ? | Réponses des jours 15, 17 et 19, recherche web, what3words, Google Maps, Street View | [jour23/23.md](jour23/23.md) |
+| 24 | Quelle exposition, quel collectif, quelle sportive, et quels musiciens le frère a-t-il pu écouter début mai 2010 ? | Recherche d'image inversée (Yandex), site d'un musée, YouTube Shorts, presse locale, réseaux sociaux publics, archive.org, programme en PDF | [jour24/24.md](jour24/24.md) |
 
 ## Outils utilisés
 
 - **exiftool** / exif.tools : lire les métadonnées des images (GPS, date, appareil)
 - **Google Maps** / **Street View** : vérifier des coordonnées et des lieux, faire le tour des boutiques, retrouver un bâtiment en vue 3D et lire les panneaux sur sa façade
 - **Google Lens** : recherche d'image inversée pour trouver un lieu
+- **Yandex Images** : une autre recherche d'image inversée, utile quand Google Lens ne trouve rien
 - **Décodeur Morse audio** (International Morse Decoders) : transformer un fichier `.wav` en texte
 - **Légifrance** : textes officiels français, dont les accords d'entreprise
 - **Gallica** (BnF) : archives de presse numérisées, avec recherche plein texte (OCR) dans tous les numéros
